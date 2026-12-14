@@ -1,0 +1,799 @@
+.navbar{
+    background-color: #0A490A;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    align-items: center;
+    height: 120px;
+}
+.menu{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+.search{
+    height:2rem;
+    position: relative;
+    display: flex;
+}
+.searchInput{
+    height: 92%;
+    background: transparent;
+    color: inherit;
+    padding-inline: 1rem;
+    border: 1px solid white;
+    border-radius: 0.75rem;
+}
+.searchInput::placeholder {
+    color: white;
+    padding-inline: 2rem;
+}
+.searchSelect{
+    height: 100%;
+    background: transparent;
+    color: inherit;
+    padding-inline: 1rem;
+    border: 1px solid white;
+    border-radius: 0.75rem;
+}
+.searchSelect option{
+    color: black;
+}
+.searchImg{
+    position: absolute;
+    left: 5px;
+    height: 100%;
+    top: 3px;
+}
+.operation{
+    display: flex;
+    gap: 1.5rem;
+}
+.iconBox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 2rem;
+    justify-content: space-between;
+    font-size: 0.5rem;
+}
+.iconBox img{
+    transform: scale(0.6);
+}
+.banner{
+    position: relative;
+    background-color: #fc1b97;
+    padding: 7rem 5rem 5rem 9rem;
+}
+.bannerLbl{
+    background-color: #B4C8B1;
+    padding: 0.3rem 1rem;
+    border-radius: 0.5rem;
+    font-size:1rem;
+    color: #0A490A;
+}
+.title{
+    font-size: 5rem;
+    color: #0A490A;
+    margin-top: 0.7rem;
+}
+.about{
+    font-size: 1.7rem;
+    width: 70%;
+    color: #0A490A;
+}
+.bannerBtn{
+    color: #0A490A;
+    background-color: #B4C8B1;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    padding: 0.4rem 1.5rem;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border: none;
+    cursor: pointer;
+}
+.bannerBtnImg{
+    width: 0.45rem;
+}
+.dicount{
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: auto;
+    text-align: center;
+    top: 5rem;
+    width: 9rem;
+}
+.w_100{
+    margin: auto;
+    text-align: center;
+    top: 2rem;
+    width: 9rem;
+}
+.number{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-size: xx-large;
+}
+.bannerImg{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 40%;
+}
+.bannerimg{
+    width: 100%;
+}
+.products{
+    max-width: 100%;     
+    margin-inline: auto;    
+    padding-inline: 2rem;   
+}
+.productTitle{
+    display: flex;
+    justify-content: space-between;   
+    align-items: center;
+    padding: 5rem 8rem 0.5rem 8rem;
+    margin-left: 4rem;
+    width: 72%;
+}
+.productTitleB{
+    color: #0A490A;
+    font-size: 3rem;
+}
+.productImg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.productBtn{
+    color: #0A490A;
+    background-color: #FFC107;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    padding: 1rem 2.5rem;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border: none;
+    cursor: pointer;
+}
+.productItem{
+    width: 22%;
+    border-radius: 1rem;
+    overflow: hidden;
+    position: relative;
+    color: white;
+}
+.productInformation{
+    position: absolute;
+    bottom: 0;
+    padding: 1rem;
+    z-index: 1;
+}
+.productInformation h4{
+    color: #FFC107;
+    font-size: 2rem;
+    margin: 0 0 0.3rem 0;
+}
+.productInformation p{
+    font-size: 1rem;
+    margin: 0 0 1rem 0;
+}
+.productInformation button{
+    background-color: #FFC107;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1rem;
+    padding: 0.5rem 2rem;
+    border-radius: 0.5rem;
+    color: #0A490A;
+    font-weight: bolder;
+    cursor: pointer;
+    border: none;
+}
+.productInformation img{
+    width: 0.5rem;
+}
+.productSection{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding-inline: 5rem;
+}
+.productCover{
+    position: absolute;
+    background-color: rgba(31, 31, 31, 0.644);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    transition: all 1s;
+}
+.productItem:hover .productCover{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 0;
+    align-items: center;
+}
+
+.cardSection{
+    color: #0A490A;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.5rem;
+    width: 18rem;
+    margin: 0;
+    border: 1.5px solid #0A490A;
+    padding: 1rem;
+    background-color: white;
+}
+
+.cardItem {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardImg{
+    width: 95%;
+    height: auto;
+    object-fit: contain;
+    margin-top: 0.5rem;
+}
+
+.cardInformaition{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    text-align: left;
+}
+
+.cardGroup{
+    font-size: 1.1rem;
+    color: #97b574;
+    font-weight: bold;
+}
+
+.cardName{
+    font-size: 2rem;
+    color: #0A490A;
+    margin: 0;
+}
+
+.starBOX{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 1.2rem;
+}
+
+.star{
+    color: #FFC107;
+}
+
+.starNum {
+    font-size: 0.9rem;
+    color: #0A490A;
+    margin-left: 0.3rem;
+}
+
+.sellBox{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.sellBoxNum{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.sellBoxDa{
+    font-size: 0.9rem;
+}
+
+.sellBox del {
+    color: #888;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.inputBox{
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.sizeBox, .quantityBox{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.sizeBoxLabel, .quantityBoxLabel{
+    font-size: 0.9rem;
+    color: #0A490A;
+}
+
+.sizeBox2, .quantityBox2{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.sizeBoxSelect, .quantityBoxInput{
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: #0A490A;
+    font-size: 1rem;
+    outline: none;
+    font-family: inherit;
+}
+
+.quantityBoxInput {
+    text-align: center;
+}
+
+.quantityBoxInput::-webkit-outer-spin-button,
+.quantityBoxInput::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.sizeBox2Small {
+    position: absolute;
+    right: 1rem;
+    pointer-events: none;
+    color: #0A490A;
+    font-size: 0.9rem;
+}
+
+.quantityBox2Small1 {
+    position: absolute;
+    right: 1rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #0A490A;
+}
+
+.quantityBox2Small2 {
+    position: absolute;
+    left: 1rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #0A490A;
+}
+
+.cardBtn{
+    color: #0A490A;
+    background-color: #FFC107;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 0.5rem;
+    width: 100%;
+    margin-top: 1.5rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cardBtn:hover {
+    background-color: #e0a800;
+}
+
+.heart{
+    position: absolute;
+    font-size: 2rem;
+    top: 1rem;
+    right: 1.5rem;
+    color: #0A490A;
+    cursor: pointer;
+}
+.p_top{
+    padding-top: 1rem;
+}
+.p_top2{
+   padding-top: 2.8rem; 
+}
+.bg_green{
+    background-color: #0A490A;
+}
+.co_white{
+    color: white;
+}
+.mt_1{
+    padding-top: 0.5rem;
+}
+.productsCategories{
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    list-style: none;
+    color: white;
+    gap: 2rem;
+ 
+}
+.click:focus{
+    color: #e0a800;
+}
+.pointer{
+    cursor: pointer;
+}
+.cardSection2{
+    color: white;
+    border: white;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    border-radius: 0.5rem;
+    width: 18rem;
+    margin: 0;
+    border: 1.5px solid white;
+    padding: 1rem;
+}
+.color_white{
+    color: white;
+}
+.cards-grid{
+    display: flex;
+    justify-content: center;   
+    gap: 1.5rem;
+    width: 75%;
+    margin-left:11rem;
+}
+.card-container-orange{
+    position: relative;
+    background-color: #E46002;
+    width: 20%;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.card_text1{
+    color: #0A490A;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 4rem;
+}
+.card_text2{
+    font-size: 1.8rem;
+    color: #0A490A;
+    margin: 0;
+    font-weight: bolder;
+}
+.card_star{
+    color: white;
+    font-size: 1.1rem;
+}
+.card_price{
+    color: white;
+    font-size: 1.1rem;
+    margin: 0.3rem;
+}
+.card_btn{
+    color: white;
+    background-color: #FFC107;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    border: 1px solid black; 
+    box-shadow: none;
+    outline: none;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    cursor: pointer;
+}
+.card_img_orange{
+    position: absolute;
+    width: 80%;
+    top: -3rem;
+    right: -4.5rem;
+}
+.card-container-yellow{
+    position: relative;
+    background-color: #FCC601;
+    width: 20%;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.card_img_yellow{
+    position: absolute;
+    width: 60%;
+    top: -3rem;
+    right: -2.5rem;
+}
+.card-container-green{
+    position: relative;
+    background-color: #327613;
+    width: 20%;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.card_img_green{
+    position: absolute;
+    width: 80%;
+    top: -2rem;
+    right: -2.5rem;
+}
+.card-container-pink{
+    position: relative;
+    background-color: #EF174B;
+    width: 20%;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+.card_img_pink{
+    position: absolute;
+    width: 60%;
+    top: -2rem;
+    right: -3rem;
+}
+.mainBanner{
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 3.5rem;
+}
+
+.mainBannerBoxDiv{
+    width: 70%;
+}
+.mainBannerText1{
+    font-size: 2rem;
+    margin-top: 1.5rem;
+}
+.mainBannerText2{
+    font-size: 1rem;
+    margin-top: 1.5rem;
+}
+.bg_yellow{
+    background-color:#FFC107;
+}
+.mainBannerBoxLeft ,.mainBannerBoxRight{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-blend-mode: overlay;
+    padding: 7rem 0 2rem 0;
+    color: white;
+}
+.mainBannerBoxLeft{
+    background: url(./images/strawberry.png) center /cover no-repeat , rgba(0, 0, 0, 0.56);
+}
+.mainBannerBoxRight{
+    background: url(./images/orange-fruit.png) center /cover no-repeat , rgba(0, 0, 0, 0.56);
+}
+.comments{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem;
+    color: #0A490A;
+    margin-top: 2.5rem;
+}
+.no-bold{
+    font-weight:normal;
+}
+.mainComment{
+    width: 40%;
+    padding-inline: 1.5rem;
+    margin-top: -10rem;
+}
+.commentPart{
+    width: 39%;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.comment1{
+    border: 1.5px solid black;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    position: relative;
+}
+.commentTitle{
+    font-size: 1rem;
+    color: #0A490A;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+.profile{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+.comment2{
+    border: 1.5px solid black;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    position: relative;
+}
+.commentImg{
+    width: 1.5rem;
+    margin-left: -1rem;
+    margin-right: -1rem;
+}
+.topScroll{
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    transition: all 1s;
+    opacity: 80%;
+}
+.topScroll:hover{
+    opacity: 100%;
+}
+.articleSection{
+    display: flex;
+    color: #0A490A;
+    margin-top: 1.5rem;
+    gap: 1rem;
+    flex-direction: column;
+    align-items: center;
+}
+.articleTitleBox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.articleSectionTitle{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.articles{
+    width: 70%;
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+}
+.articleBox{
+    width: 33%;
+    border-radius: 0.5rem;
+    background-color: white;
+}
+.articleImg{
+    border-radius: 0.5rem;
+    width: 100%;
+    height: 15rem;
+    object-fit: cover;
+}
+.articleInformation{
+    margin: 1rem;
+    margin-left: 1.7rem;
+}
+.articleInformationTitle{
+    font-size: 1.6rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.articleTag{
+    color: #0A490A;
+    border-radius: 0.5rem;
+    background-color: #FFC107; 
+    padding: 0.5rem;
+    position: absolute;
+    margin: 1rem;
+    font-weight: bold;  
+}
+.footer{
+    position: relative;
+    background-color: #0A490A;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footerBackgroundBox{
+    height: 20rem;
+    width: 100%;
+    position: absolute;
+    top: -20rem;
+    background-color: #0A490A;
+    z-index: -1;
+}
+.footerSection{
+    color: white;
+    display: flex;
+    justify-content: center;
+    width: 70%;
+    padding: 1rem;
+    margin-top: 4rem;
+}
+.footerSectionTextBox{
+    width: 40%;
+    margin-right: 3rem;
+}
+.footerTitle{
+    color: #FFC107;
+}
+.footerText{
+    margin-top: 1rem;
+    font-size: small;
+}
+.footerList1 ,.footerList2{
+    list-style: none;
+    width: 15%;
+    line-height: 2rem;
+    font-size: small;
+    cursor: pointer;
+}
+
+.subBox{
+    width: 40%;
+    margin-left: 2rem;
+}
+.emailBox{
+    height: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    border: 1.5px solid white;
+}
+.emailBoxInput{
+    border: none;
+    background: transparent;
+    width: 80%;
+    padding-left: 0.8rem;
+}
+.emailBoxBtn{
+    background-color: #e0a800;
+    padding-inline: 0.5rem;
+    color: #0A490A;
+    font-size: 1.5rem;
+    cursor: pointer;
+    text-decoration: none;
+    padding-top: 0.3rem;
+}
+.bold{
+    font-weight: bolder;
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+.bottomFooter{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem;
+    color: white;
+    margin-top: 3.5rem;
+}
+.text-yellow{
+    color: #e0a800;
+}
